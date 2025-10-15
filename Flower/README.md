@@ -1,0 +1,47 @@
+https://github.com/abbamelka/flowershopHemen.git
+---
+
+# Flower Store Full Stack Website{ecommerce site}
+
+This project is a full-stack flower store website created as an ecommerce site for my friend Hemen Girma. The website is built using HTML, CSS, JavaScript, PHP, MySQL, and the XAMPP server. It includes multiple pages such as home, about us, products, and feedback. 
+
+### Features:
+- Home page
+- About us page
+- Products page with various types of flowers
+- Feedback page
+- Login/logout icon
+- Two types of users: regular users and admins
+    - Regular users can buy products and send feedback
+    - Admins can edit products, manage orders, and view feedback
+- Cart icon on the home page to display the number of products in the customer's order
+- 10% discount on all products
+
+### Technologies Used:
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- XAMPP/Wampp server . if you use linux you can also use lampp
+
+### How to Use:
+1. Clone the repository.
+2. Install and configure XAMPP server.
+3. Import the database file provided (`database.sql`) into your MySQL database.(localhost/phpmyadmin)
+4. Place the project folder inside the `htdocs` directory of your XAMPP installation.
+5. Start the Apache and MySQL services in XAMPP.
+6. Open your web browser and navigate to `localhost/flower-store`.
+7. Use the login/logout icon to log in as a regular user or an admin.
+8. Explore the different pages including home, about us, products, and feedback.
+9. Regular users can buy products and send feedback.
+10. Admins can edit products, manage orders, and view feedback.
+11. Add products to your cart and enjoy a 10% discount on all items.
+
+### Additional Information:
+-This project is developed by Melkamu.Dagne for Hemen flowershop 
+- Feel free to explore the website and provide feedback.
+    on phone:0924460364
+       email:melkamudagne19@gmail.com
+
+---
